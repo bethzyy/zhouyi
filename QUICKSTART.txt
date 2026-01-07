@@ -1,0 +1,107 @@
+╔════════════════════════════════════════════════════════════╗
+║     Bazi Fortune Telling Web App - Quick Start            ║
+║     八字算命Web应用 - 快速开始                            ║
+╚════════════════════════════════════════════════════════════╝
+
+┌──────────────────────────────────────────────────────────┐
+│  STEP 1: Install Dependencies (First time only)         │
+└──────────────────────────────────────────────────────────┘
+
+Double click: setup.bat
+
+Or manual:
+  pip install Flask flask-cors anthropic lunar-python
+
+
+┌──────────────────────────────────────────────────────────┐
+│  STEP 2: Set API Key                                     │
+└──────────────────────────────────────────────────────────┘
+
+Open CMD and run:
+  set ZHIPU_API_KEY=your-api-key
+
+Get API Key from: https://open.bigmodel.cn/
+
+
+┌──────────────────────────────────────────────────────────┐
+│  STEP 3: Start App                                       │
+└──────────────────────────────────────────────────────────┘
+
+Double click: run.bat
+
+Or manual:
+  python app.py
+
+
+┌──────────────────────────────────────────────────────────┐
+│  STEP 4: Open Browser                                    │
+└──────────────────────────────────────────────────────────┘
+
+Visit: http://localhost:5000
+
+
+┌──────────────────────────────────────────────────────────┐
+│  Testing                                                 │
+└──────────────────────────────────────────────────────────┘
+
+Double click: check.bat
+
+Or manual:
+  python test_full.py
+
+
+╔════════════════════════════════════════════════════════════╗
+║  Common Issues / 常见问题                                 ║
+╚════════════════════════════════════════════════════════════╝
+
+Q: "Python not found"
+A: Install Python 3.8+ from https://www.python.org/downloads/
+
+Q: "pip install failed"
+A: Use China mirror:
+   pip install Flask flask-cors anthropic lunar-python -i https://pypi.tuna.tsinghua.edu.cn/simple
+
+Q: "ZHIPU_API_KEY not set"
+A: Run in CMD:
+   set ZHIPU_API_KEY=your-key
+
+Q: "Port 5000 occupied"
+A: Change port in app.py (last line):
+   app.run(host='0.0.0.0', port=5001, debug=True)
+
+
+╔════════════════════════════════════════════════════════════╗
+║  File List / 文件列表                                      ║
+╚════════════════════════════════════════════════════════════╝
+
+setup.bat    - Install dependencies / 安装依赖
+run.bat      - Start app / 启动应用
+check.bat    - Run tests / 运行测试
+app.py       - Main app / 主程序
+
+
+╔════════════════════════════════════════════════════════════╗
+║  Important Notes / 重要提示                                ║
+╚════════════════════════════════════════════════════════════╝
+
+1. Set ZHIPU_API_KEY every time you open new CMD
+   每次打开新CMD都要设置API密钥
+
+2. Don't share your API Key
+   不要分享你的API密钥
+
+3. This app is for learning and entertainment only
+   本应用仅供学习和娱乐使用
+
+4. Fortune telling is for reference only
+   命理分析仅供参考
+
+
+╔════════════════════════════════════════════════════════════╗
+║  Project Location / 项目位置                                ║
+╚════════════════════════════════════════════════════════════╝
+
+C:\D\CAIE_tool\MyAIProduct\zhouyi\
+
+
+Enjoy! / 祝使用愉快!

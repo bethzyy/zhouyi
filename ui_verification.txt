@@ -1,0 +1,10 @@
+UI VERIFICATION RESULTS
+============================================================
+
+Title: 八字命理 - 周易算命
+Calendar Selector: 阳历(公历), 阴历(农历)
+Bagua Symbols: 4/8 found
+Wuxing Elements: 5/5 found
+Chinese Style Colors: NO
+Tabs: 八字命盘, 骨重, 运势解读
+Markdown Library: YES
